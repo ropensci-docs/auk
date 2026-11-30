@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "bfda2f8be20bc88224ec7528d221cd8c46a79993",
+    "author": "Matt Strimas-Mackey <mes335@cornell.edu>",
+    "time": "2026-11-30T22:59:20Z",
+    "files": 94,
+    "merge": false,
+    "message": "rollback exotics\n"
+  },
+  "repo": "https://github.com/CornellLabofOrnithology/auk",
+  "pkg": "auk",
+  "time": "2026-11-30T23:37:43Z"
+}
